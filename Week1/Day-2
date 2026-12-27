@@ -1,0 +1,57 @@
+
+# 1. Multiplication Table
+
+number = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(number, "x", i, "=", number * i)
+
+
+# 2. Reverse a String
+
+name = input("Enter a name: ")
+
+print(name[::-1])
+
+
+# 3. Find the Largest Number in a List
+
+numbers = [10, 30, 51, 21, 41]
+
+largest = numbers[0]
+
+for i in numbers:
+    if i > largest:
+        largest = i
+
+print(largest)
+
+
+# 4. Remove Duplicates from a List
+
+numbers = [10, 20, 10, 30, 3040, 50]
+
+unique = []
+
+for i in numbers:
+    if i not in unique:
+        unique.append(i)
+
+print(unique)
+
+
+# 5. Count Word Frequency Using a Dictionary
+
+sentence = "a bc d e f as cs s s cs a b c s"
+
+mid = sentence.split()
+
+frequency = {}
+
+for i in mid:
+    if i in frequency:
+        frequency[i] += 1
+    else:
+        frequency[i] = 1
+
+print(frequency)

@@ -1,0 +1,32 @@
+# Day 4 - File Handling and Exception Handling
+
+# 1. Write student data into a file
+
+with open("student.txt", "w") as a:
+    a.write("Name: Rupa\n")
+    a.write("Course: B.Tech CSE\n")
+    a.write("Marks: 90\n")
+
+
+# 2. Read student data from a file
+
+with open("student.txt", "r") as a:
+    print(a.read())
+
+
+# 3. Handle division by zero
+
+a = int(input("Enter a number: "))
+b = int(input("Enter a number: "))
+
+try:
+    c = a / b
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+else:
+    print("Result:", c)
+
+finally:
+    print("Completed")

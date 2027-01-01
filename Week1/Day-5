@@ -1,0 +1,59 @@
+import numpy as np
+
+# 1. Create a 2D array of student marks
+a = np.array([
+    [90, 56, 87, 23, 21],
+    [34, 56, 78, 90, 21],
+    [65, 87, 53, 23, 32],
+    [56, 78, 21, 34, 53]
+])
+
+print(a)
+
+# Check array properties
+print("Shape:", a.shape)
+print("Dimensions:", a.ndim)
+print("Total elements:", a.size)
+print("First row:", a[0])
+print("Third element of first row:", a[0][2])
+
+
+# 2. Calculate average, minimum and maximum marks
+a = np.array([10, 20, 30, 40])
+
+print("Average:", np.mean(a))
+print("Minimum:", np.min(a))
+print("Maximum:", np.max(a))
+
+
+# 3. Calculate the sum of array elements
+a = np.array([
+    [10, 20, 30, 40],
+    [20, 50, 60, 43]
+])
+
+print("Total sum:", np.sum(a))
+
+
+# 4. Perform basic matrix operations
+a = np.array([
+    [10, 20, 30, 40],
+    [20, 50, 60, 43]
+])
+
+b = np.array([
+    [5, 10, 15, 20],
+    [10, 20, 30, 13]
+])
+
+# Addition
+print("Addition:")
+print(a + b)
+
+# Subtraction
+print("Subtraction:")
+print(a - b)
+
+# Element-wise multiplication
+print("Multiplication:")
+print(a * b)
